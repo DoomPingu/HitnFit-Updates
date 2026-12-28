@@ -1,1 +1,16 @@
-{}
+{
+	"android/1": {
+		"build": 2,
+		"file": "android_app1_2.pck",
+		"sha256": "d622d16fa02b0caa036a4d18beb765622c5f06d9afc9c58bd90b9342dde43f84",
+		"sign": "YBNGRnciT0dc9tEzWuhYihKNN2cok7dNQvyQ9yuUNYs0DdB1ZvhZ7eqyrEanzFdYfOnc84Ir9A38FpA/+FBr4y6Z1zZ5xO7ekbalEE5k1DULWi9zVV21ZWHp9jpOP5V5Mf/nRqGyJzdVOzg4bDmGuKYxNCQs2I5gu5LUzz8ZbaZXPN/3e2u56lBDShTFHRk00LzTQNQG7CUjWX2mvRkVeT7Q5d+/k673PQW5ZbN5QtnHIuUuwmchJntlCl5QuTtGH1+JB0qLy0ARCpGwcHBiBxl/X4Wcehre6GzlS6kvEqTxtn/gghMdEXXOgUl5lwGtOAwSEvMH9v+qBcnLo8ymyad6PQByWULr0O1oPXk9WS/DaNIW+zHFETO8U1ssvhycbuKcU4lobuZawjdDaa09/Vc57hL7bOg8QFZD9pvZCLYs5n+oibvRXDCxNA+RyIyu3egzphW4IUuZZAXWSHMhx6PIL8KlD2BIchuQ0HGtOJpg+sKko9FwAPfyKWYfEMfu",
+		"size": 63752
+	},
+	"pc/1": {
+		"build": 2,
+		"file": "pc_app1_2.pck",
+		"sha256": "d622d16fa02b0caa036a4d18beb765622c5f06d9afc9c58bd90b9342dde43f84",
+		"sign": "M81Fed6OJlAaU9gd+gdmZFBtgJxGHtaEaqw/rexWKRpF+hp5wzUrvUSbFvLeTiaNlrjSB96s/Vklg94dubD9XxMVKYBeT+5A/O3+PPiceBQEv/8cFtxQSH+TOK+jIXwGHM5W/sq9N2vYsGljLUiGhZUFGvBq/+M6mEitxpNLHGgLPtWSC8XG9injT2/G55MfXY9k2nWgzwUAzPUf0IUbfv4WLVeQ61ekNS+Tu3p2Fz66q/kFF+3TUlYyH9d+/G9EWA1STMn2fL68bTbkSARinSNEdC5XgAbJMPK69GrFEQQsf2f3f0Xmg9tISMQp4M8Wsge253iZJx13sUXu22gavr0ppzRM02tVMBXnEWVI59IPplwEiF/nM3bM5Xtc03YpkbZ+3f+GGN0uwrMYMJqRBc0AVgKA+bX6liOHe2fQmzVo+csvf5DWdc0zK9qhDvqS+20uiXi6Fxpe6II+p1Zk21Mr1I2L3Vxe80YQtL7xAGjIwP+hq5vAvKswwGF9an0V",
+		"size": 63752
+	}
+}
