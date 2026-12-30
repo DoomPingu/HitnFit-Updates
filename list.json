@@ -1,30 +1,30 @@
 {
 	"android/1": {
-		"build": 17,
-		"file": "android_app1_17.pck",
-		"sha256": "a4d00bcc00cf40fbefc1caf63449a6cc74d8b99a535cbfc2a252bf7729a528a8",
-		"sign": "I/uBuf8ha1CgF7No9Y6QKAy0NbqihyUO8dv2YmMJUuaO7lovHC/0BJHNA0E+XR7FPtld01+bzfwHs85xTG6hrEbH5WiTYy/joSzGljGqoEQ6KThV/U4j3utfUnDsMaJdWFbdXjC7PYjsqg/sZgteS0W8xWKsS4sIx7e0ok4BrfWbdTc+XK3XU1U7FYZSojQSt8GFRgHwcL6od1V2JOobyS6GIKT1EVPqdYjV3/6vDR1yPyDvFN6wA67kaOlbHbMe9PQ0nPyxcdSrm0EBXfZj92AfN8HEkkM0hKmXcPTuLsCD8AGBnEPzHVfdYKVP1E3Gmn+EHKhhyJV6klUfg1/NVs1PFhVFg83Bm1mw7y0KhpjVoqciOi3L7Lif52K7Ebua3yghwMJUL8wEEc2SHQPjtlLiCLg2C/XUF2GZk1//RVYslhG1KMowyYyfF+LZEX2RciTnstia8Qt5+YAPcObcYOvGlQ9yH1CQ8LfSdSdzRweTk3Og3huPVf6E80SROrNN",
-		"size": 901772
+		"build": 18,
+		"file": "android_app1_18.pck",
+		"sha256": "a4b766943c8039916fe31e481f87c067f77d56fbb5db149c1360b68d795dafb8",
+		"sign": "nff14MRGcVm+piL8REZw5JkI6/tUIEipUC4b+5a+sP5qqlJGAv1XictG5g7e61wz1zk9EbeQtlqt6STCNxF1oYmPK4+SIfBjXBjmUeaZB4j3J13Ws47ArP5gEI3MmGkS/KADjSpmDDYdl9qB178yQfheJweyHDa+wqmIzgAZ3hwKUly4/sFXVREWTeh8h8DrCydhQue+OWboRUlPvK4bq23t3sKQEYL/l+iVytViTPsYVbnGbetJ8boQS5+zKXryzTTyVnxwzC+PYeHqrOa55YnvDpPhnzXFQhMnBk/WzSe+I7bVzYUEWuElwUjqsta2MsIT/Is6rPWuXe8uLK9EsKBL8IMBMOiuEdrlDoan9Pun/j0QJBwln+U1CfsF6qtkeDuy89kijWLpDrMcMIBDS5K7j3LavZM6teQhpggAL5GIar/PQ41WRUMZQKBAxBeHbz854/NOa7rQsFCjbLtIkD21wMyjv2n/KmBJWxtSXL3Vp3do481Hyv2Lbnqp/t5z",
+		"size": 1007868
 	},
 	"android/2": {
-		"build": 17,
-		"file": "android_app2_17.pck",
-		"sha256": "66517014b3dbd2c0cade7b6b7681155f92693b81fe6d722e0313d0a0953ad2ec",
-		"sign": "BBOVjOmgoji/Q/WGYm/dE5o5I/pze3glXgrQRGPpLjNS+i+2+58KMGjkXicrdNhwVb7AjsUOU+T+6DzN4axiqGMa5g69rUUw3oI1P0DVPEYeBQEkJcht/sCG/dXYAMHzaCtOtFd/viGPgyWWbPmKM+eFHh9aSp74Jb1yDgYTWVFNPyTf+ZYjWG+Ew9tlW9OhuybVA3xdtpPzRByTtYKFR1BJa+M7VfgpD57FcD95gM52x3y4VxmhJlB3ixJDuCL0vpMjXDhhDl+wk8Hqe2NV5xxDCxktfyvzK1Sa2dmcyj9jFGe0H2dIR07AKBWGcsYTaC+H8ocwAsxVANsjRtBaEUmFsqScLyAmsaWnt+uquB4jAWz7j7SWeTJveZvMqN9bh39F2hzpV56OxM1j0U5u88J8T3cTuMUrO115Wqe04EzDwH2YKmsJ+HBUgJQzKczhIMjqrGqmVvzyv49nc/fn8DgYdJ0sZKL2zs2ui+mhWzZgXqFP0vWvgdZw8HHQWQ4f",
-		"size": 625364
+		"build": 18,
+		"file": "android_app2_18.pck",
+		"sha256": "f45c03a22335b12328b7bf9a11f8e4fb73401375763492e54c861f163a70edc7",
+		"sign": "mgS4PoB6KuztbGMhErMQ3NYmQmwwkTbJ2IuGQwkfwL2lx3a1dGZNGwvns5GkK6qgfVJbjRFuAPZeYuszdOJUM/mUuyuVe3Tr9yKB/YWTZ+fbX9AfEIYRbcb/U15D0w+/8nRVMbL0ZEAMLgZdWSjgxHKZIeunKI9PxxEcSHsUGdwyb3EaLuhCld2MDDYw4GF5MulvqVVjxQFu38SngrWfzmYQkl2aK8sZ5FZHq7XEq/PVoxoyE2mnTEu0MtVMf8GFvbfSg1SLwJ9NWyZ6JT5Pqpse4vqW6ySnInlX+TPdwUhzmv0DbpArUTWPOC2jIfeIxZwj2VbNXTaH8QOwS/A64DjT0eezogBwuadghfZNHokaVa/0C502HsvwQdyRtcw3J3ezyP8oUdaA9W4I4AFz/nqsSoHcQla/96sN4DlWthHvQhEfMtZkdjYQiSmFl7u5Pke8v/AE8uwBUHXeh2ypjSngo6/ChPEZN15EgWF1HopQ/52NAXVxztlOfwdEO+ZZ",
+		"size": 762876
 	},
 	"pc/1": {
-		"build": 17,
-		"file": "pc_app1_17.pck",
-		"sha256": "a4d00bcc00cf40fbefc1caf63449a6cc74d8b99a535cbfc2a252bf7729a528a8",
-		"sign": "hc5T/DrfDN/8QSw7z63QFeFyFDBdF5IYDqTzVjzsVYPJvxSVciWHYpCOmWSFEhqTjrIgCIwdCs8tIoOuWfOyBlLC1IR09xwKFIbFRmlimGJTFOrCKdwdM7CExvb1dB7+FzXP3aP88XxvQhP7yR8XhlxynFK1JuD62oCcGrOJ6dnLRmAi4FAtmBhZY7CXXH1KU6YrTSk1mgf4OJXNRiltLW/2olPY4FmtihaSirhJSBmcaNx3lpjQ4mMbq6mNjZ2oMC3852Q7hNxp7fIAkQwwwsfV/CRJhdU8YxE2rMPbAU1FjJTAqsbpVnyyIw2FiJXWYlFBpeuIVT/n+WdnpJynzu1grZzw462ZrsDraiQZ5MbeQluU4DSBd/GMb2cjKM/wuREr8zpsmQbM9Xo5ZjT/kyas+ITtkSrbK6a8pRjTfsowo3k3dt9bok06H7Gd7P8tTkM2i/1rlnxQicz28njUX638ImcU9FYsr8C9vQLS0PIpk0u/sdnKpj29J7dEoVXx",
-		"size": 901772
+		"build": 18,
+		"file": "pc_app1_18.pck",
+		"sha256": "a4b766943c8039916fe31e481f87c067f77d56fbb5db149c1360b68d795dafb8",
+		"sign": "LvsZC5ALRe8HQUt+/dPgFjmp6Oa4VnBvF6xgsudZl6dD2p4btYe47PIrseu9L0Jb3tiNr+lcIMGJ9pV5EI9dz6OC2XMhooq6W2GhTXGXV5Lr2+f2LNwDWA95PEAnxTTCfE5bwDkmVRCarN+uoFdKz3u3n7t3gI1AIRtoDmpIhOb+OhBrhsCHj81CYJ3R18HKqiupLFyEYENZJCd2DKRCwL3hwbOr133x8eN+hOH6uSZhIO6Hvs196Vjxtut06ZNRsWJMGRyyD+yQa9Ld5mgDdMO5BZ7XcfsZdjtCK8Dh/5gs11VkxSKqBs/SOnz94NWkHXpkGCbkHBoeaUA2mYGv/9mWT8pOqk+tH5CqOoj0uaB2FGcsXGGbisEgPRGjuRhGKAAGOZ6XKwCR3YDNJN6Hs2HQhJDoysyl+4rOXTQmife7OJG+hcG0hD6M7pEPwB71V2C0ppVMbzaKLPT0WbXEKMg2gV93spNnuk2lKcUlrBW7zSwaYQlA3lQXDFhoLOkC",
+		"size": 1007868
 	},
 	"pc/2": {
-		"build": 17,
-		"file": "pc_app2_17.pck",
-		"sha256": "66517014b3dbd2c0cade7b6b7681155f92693b81fe6d722e0313d0a0953ad2ec",
-		"sign": "ffmjmUGZ/kZwWPABauP430pNkkyIcHW1DS38m/FO0fQkDqL6GI8misJNQqCWE9FBdw+N+g8XfEajZboelsQrk2LKEa+tDoWrTgvAcmoBEtN8DPn/ikKivzN/4a7oyB69nyiTNlBOvojym8xuyFAzAM4GLhsp8JzQO0jlhoFectpE8enSAbZDnANdRHk0Vjb4Fjbj3uzeMf2TUHJJyZff0M3WMnAURToN16uG7vP6ohP0W/2BY/buUISy5wpcEwfmGD4LZQqqUKX6VoPQ0hks7n1j3LaWHvI1IKJsdNNMYUUHDdiCF2iSD/WAPtoVXXV2w1+dpWZP5F2PnxQVSJOA1RVUSeMczpEI6CNQAFYV6eNLjpOYA1Y6niVwLJrfIpEPAmG/wjMe5mCK/y4W9sGnRyQdvdA2n/uDrv4Fb+6Ytl/NG841h+MqqDz0t/TstLf5DSHS8HgL04YmrpKhm6wqbXq23HhH6AN+zlNTbHI56qPEMbfL0Tubmkpfzerw3ztT",
-		"size": 625364
+		"build": 18,
+		"file": "pc_app2_18.pck",
+		"sha256": "f45c03a22335b12328b7bf9a11f8e4fb73401375763492e54c861f163a70edc7",
+		"sign": "k9LxZfWM7EgkP18eJwGXvqNY83B5CHnpSvbCJp+A6AdMFDST83Q4U+ez9Gl1/UDyH2wSuXiXW3EPBcQMv+ErWDFcIDyd5tUe5aZ+Cban33zDV//WthURHjOHytKFq+lhWtWOi1qRvQWyRKC7Hxdmtex0d5laloFzvoxjoB7fmdnLBAecYRZNm7jBHCPgpFfqwG1IpCYvtSs8A8gLfzHNruDU9caKdnhKcJd5nwDjTqioRSY8GdEwwRw5jjk0KeGnowhfFl/qmkNVq7ccN+JkHF33Oi3TVPT2lD0OwcE4Qi602k1+BM1ku6k9LYhnk2H2zrcASBh4m//suQzZTIqShHcUgjliG0MkJwNu1ubScZyvKxJk0pACbeiw9eMQ7bw2zIdNVOjZXqeQTkFtPFanUImizLihpTPz1FpTULYDyh8hFJLmoary5LqaXciyzM8oCvBFfr1eL/MmvVxe+BjEteAQPHoj/kMnJ8fD3KOCCt2zUT/Q1UQIVjJoIm7qVJ90",
+		"size": 762876
 	}
 }
